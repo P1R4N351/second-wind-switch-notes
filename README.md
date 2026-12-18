@@ -44,6 +44,14 @@ downscaled to 1,024 px; converted models, textures and physics were checked by h
    with the mod's files appended and an index that points replaced names at the new data. `botw_aoc_index.py` and
    `botw_romfs_index.py` index the stock images.
 
+## Support
+
+If this work is useful to you, donations are gratefully accepted.
+They are voluntary, unlock nothing, and go to this repository's maintainers (PiSCES).
+
+- Bitcoin: `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- VitaDB profile: [PiSCES](https://www.rinnegatamante.eu/vitadb/#/user/PiSCES)
+
 ## Licence
 
 The scripts here are MIT. They call or adapt BCML (GPL-3.0), HKXConvert (GPL-3.0) and BfresPlatformConverter (MIT),
